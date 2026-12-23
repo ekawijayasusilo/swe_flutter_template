@@ -11,7 +11,7 @@ environment:
   flutter: 3.50.1
 
 dependencies:
-  bloc: 9.2.1
+  bloc: 9.2.3
   firebase_analytics: 13.0.1
   firebase_auth: 7.0.1
   firebase_core: 5.1.0
@@ -21,7 +21,7 @@ dependencies:
   firebase_remote_config: 7.0.1
   flutter:
     sdk: flutter
-  flutter_bloc: 9.1.1
+  flutter_bloc: 9.1.4
   flutter_localizations:
     sdk: flutter
   intl: 0.20.3
@@ -29,9 +29,9 @@ dependencies:
   swe_design_system: 0.1.0+1
 
 dev_dependencies:
-  bloc_lint: 0.4.3
-  bloc_test: 10.0.0
-  bloc_tools: 0.1.0-dev.25
+  bloc_lint: 0.4.5
+  bloc_test: 10.0.2
+  bloc_tools: 0.1.0-dev.28
   flutter_test:
     sdk: flutter
   mocktail: 1.0.5
