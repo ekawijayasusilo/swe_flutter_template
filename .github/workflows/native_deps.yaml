@@ -41,7 +41,7 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -51,7 +51,7 @@ jobs:
       # Writes android/local.properties so Gradle can load the Flutter plugin; no full build needed.
       - run: flutter build apk --config-only --flavor development -t lib/main_development.dart
 
-      - uses: gradle/actions/dependency-submission@v6.4.1
+      - uses: gradle/actions/dependency-submission@v6.5.0
         with:
           build-root-directory: android
 
@@ -67,7 +67,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -101,7 +101,7 @@ jobs:
             --lockfile=ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved || rc=$?
           [ "$rc" -le 1 ]
 
-      - uses: github/codeql-action/upload-sarif@v4.39.5
+      - uses: github/codeql-action/upload-sarif@v4.39.7
         with:
           sarif_file: osv.sarif
           category: osv-scanner-ios
