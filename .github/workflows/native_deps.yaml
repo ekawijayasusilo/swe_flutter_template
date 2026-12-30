@@ -21,7 +21,7 @@ permissions: {}
 
 env:
   # renovate: datasource=github-releases depName=google/osv-scanner
-  OSV_SCANNER_VERSION: "2.7.1"
+  OSV_SCANNER_VERSION: "2.8.1"
 
 # Report-only scans of the native dependencies Flutter plugins pull in, which pub and Dependabot don't see.
 jobs:
